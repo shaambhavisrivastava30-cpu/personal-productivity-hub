@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Progress</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <nav>
+    <a href="home.html">Home</a>
+    <a href="todo.html">To-Do</a>
+    <a href="notes.html">Notes</a>
+    <a href="progress.html">Progress</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+  <main>
+    <h1>📈 Progress Tracker</h1>
+    <input id="taskInputP" placeholder="Enter task">
+    <button onclick="addProgressTask()">Add Task</button>
+    <ul id="progressList"></ul>
+    <h3>Overall Progress</h3>
+    <div style="background:#ddd; width:300px; height:20px;">
+      <div id="progressBar" style="background:green; height:20px; width:0%;"></div>
+    </div>
+  </main>
+</body>
+</html>

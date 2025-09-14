@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Contact</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <nav>
+    <a href="home.html">Home</a>
+    <a href="todo.html">To-Do</a>
+    <a href="notes.html">Notes</a>
+    <a href="progress.html">Progress</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+  <main>
+    <h1>📬 Contact Us</h1>
+    <form onsubmit="sendContact(event)">
+      <input type="text" id="name" placeholder="Your Name" required><br>
+      <textarea id="message" placeholder="Your Message" required></textarea><br>
+      <button type="submit">Send</button>
+    </form>
+    <p id="contactStatus"></p>
+  </main>
+</body>
+</html>

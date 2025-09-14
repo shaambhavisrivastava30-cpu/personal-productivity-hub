@@ -1,0 +1,7 @@
+body { font-family: Arial, sans-serif; margin: 0; background: #f4f4f4; }
+nav { background: #333; padding: 10px; }
+nav a { color: white; margin: 0 10px; text-decoration: none; }
+nav a:hover { text-decoration: underline; }
+main { padding: 20px; }
+input, button { padding: 6px; margin: 5px; }
+button { background: #0077cc; color: white; border: none; cursor: pointer; }
